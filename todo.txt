@@ -1,0 +1,17 @@
+Good instructions for filling out bingo details
+Ping team on audit
+add hub guild id to details
+
+
+---
+Make dungeon state team names dynamic
+complete room
+- Add loot
+- Generate nav buttons 
+use dynamite
+- Generate nav buttons
+use lockpick
+- Generate nav buttons 
+use lantern 
+Nav buttons 
+- Generate a new room based on dungeon map 

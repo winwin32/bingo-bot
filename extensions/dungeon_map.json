@@ -1,0 +1,19 @@
+{
+  "0,0": {
+    "tile": "Tile 1",
+    "loot": 3,
+    "north": {"type": "lock"},
+    "south": null,
+    "east": {"type": "debris"},
+    "west": null
+  },
+
+  "1,0": {
+    "tile": "Tile 2",
+    "loot": 2,
+    "north": {"type": "lock"},
+    "south": null,
+    "east": null,
+    "west": {"type": "debris"}
+  }
+}

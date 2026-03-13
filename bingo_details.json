@@ -1,0 +1,26 @@
+{
+    "bingo_name": "Clash of Titans",
+    "team_1_name": "Hawks",
+    "team_2_name": "Boars",
+    "team_1_board": [
+        "Tile 1",
+        "Tile 2",
+        "Tile 3"
+    ],
+    "team_2_board": [
+        "Tile 1",
+        "Tile 2",
+        "Tile 3"
+    ],
+    "team_1_hidden": [
+        "Tile 2",
+        "Tile 3"
+    ],
+    "team_2_hidden": [
+        "Tile 1",
+        "Tile 2",
+        "Tile 3"
+    ],
+    "approval_channel": 1356309861155209226,
+    "audit_channel": 1463968736896614485
+}

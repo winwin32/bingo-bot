@@ -1,0 +1,13 @@
+{
+  "Hawks": {
+    "position": [0,0],
+    "loot": 0,
+    "completed_rooms": []
+  },
+
+  "Boars": {
+    "position": [0,0],
+    "loot": 0,
+    "completed_rooms": []
+  }
+}
